@@ -1,13 +1,6 @@
 # AZ-900: Microsoft Azure Fundamentals
 ## Unit 5 — Pricing, Cost Management, SLAs, and Azure Management and Deployment Tools
 
-**Course Outcome Covered:** CO5 — Analyze Azure pricing, cost management and deployment tools.
-
-**Note on scope:** The syllabus lists Azure Pricing Factors, Pricing Calculator, Cost Management Tools, Budgets and Alerts, Service Level Agreements, Azure Portal, Azure CLI, Azure PowerShell, Cloud Shell, Azure Resource Manager, and Infrastructure as Code Principles. The AZ-900 exam objectives these topics map to ("Describe cost management in Azure" and "Describe features and tools for managing and deploying Azure resources" and "Describe monitoring tools in Azure") also test several items the syllabus wording does not name: **the TCO Calculator, cost-saving options (Reservations, Savings Plan, Spot VMs, Azure Hybrid Benefit), composite SLAs and the service lifecycle, Bicep, Azure Arc, Azure Advisor, Azure Service Health, and Azure Monitor.** These are included below and marked **(AZ-900 Add-on)**.
-
-**Prerequisites used in this unit:** Consumption-based pricing and CapEx vs OpEx (Unit 1, Sections 2 and 8), High Availability and SLAs (Unit 1, Section 9), Autoscale (Unit 1, Section 11), Resource Groups and the resource hierarchy (Unit 2, Sections 4–7), Azure Resource Manager (Unit 2, Section 8), VM options and Availability Zones (Unit 2), storage redundancy and access tiers (Unit 3), and tags, Azure Policy, and locks (Unit 4).
-
----
 
 # PART A — PRICING AND COST MANAGEMENT
 

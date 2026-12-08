@@ -2,8 +2,6 @@
 ## Complete Practice Question Bank (Units 1-5)
 
 **Total Questions:** 314  
-**Coverage:** Unit 1 (70) | Unit 2 (66) | Unit 3 (71) | Unit 4 (55) | Unit 5 (52)  
-**Format:** Each question lists its Unit and Section number from the course notes. Correct answer positions are balanced across A-D.
 
 ---
 
